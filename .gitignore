@@ -1,0 +1,21 @@
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+.idea/
+
+# --- Claude local settings ---
+.claude/settings.local.json
+
+# --- .NET ---
+[Bb]in/
+[Oo]bj/
+*.user
+
+# --- Node ---
+node_modules/
+dist/
+
+# --- Uploaded files (runtime, not part of the repo) ---
+**/uploads/
